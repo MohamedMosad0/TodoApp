@@ -1,4 +1,4 @@
-# TodoAppC42
+# TodoApp
 
 A modern, native Android task management application built with Kotlin, MVVM architecture, and Room database. Designed with Material Design standards, featuring interactive date scheduling, swipe actions with undo capability, and seamless light/dark theme customization.
 
